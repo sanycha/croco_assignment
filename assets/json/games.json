@@ -1,0 +1,50 @@
+[
+  {
+    "gameId": 1,
+    "homeTeam": "Liverpool",
+    "awayTeam": "Barcelona",
+    "odds": { "1": 1.8, "X": 3.2, "2": 4.5 }
+  },
+  {
+    "gameId": 2,
+    "homeTeam": "Real Madrid",
+    "awayTeam": "Manchester United",
+    "odds": { "1": 2.0, "X": 3.0, "2": 3.5 }
+  },
+  {
+    "gameId": 3,
+    "homeTeam": "Bayern Munich",
+    "awayTeam": "Juventus",
+    "odds": { "1": 1.6, "X": 3.5, "2": 5.0 }
+  },
+  {
+    "gameId": 4,
+    "homeTeam": "Paris Saint-Germain",
+    "awayTeam": "Chelsea",
+    "odds": { "1": 2.1, "X": 3.3, "2": 3.8 }
+  },
+  {
+    "gameId": 5,
+    "homeTeam": "AC Milan",
+    "awayTeam": "Inter Milan",
+    "odds": { "1": 1.9, "X": 3.4, "2": 4.0 }
+  },
+  {
+    "gameId": 6,
+    "homeTeam": "Arsenal",
+    "awayTeam": "Tottenham",
+    "odds": { "1": 2.3, "X": 3.6, "2": 3.2 }
+  },
+  {
+    "gameId": 7,
+    "homeTeam": "Borussia Dortmund",
+    "awayTeam": "Schalke",
+    "odds": { "1": 1.7, "X": 3.1, "2": 4.2 }
+  },
+  {
+    "gameId": 8,
+    "homeTeam": "Atletico Madrid",
+    "awayTeam": "Sevilla",
+    "odds": { "1": 1.95, "X": 3.0, "2": 3.9 }
+  }
+]
