@@ -67,6 +67,7 @@ void main() {
   setUp(() {});
 
   testWidgets('Successfull authentication with credentials', (tester) async {
+    // Fake data
     final user = await MockUserLoader.load();
     when(
       () => mockedRemoteDataSource.login(credentials),

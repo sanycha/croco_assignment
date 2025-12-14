@@ -32,6 +32,7 @@ class AuthRemoteDataSource {
       );
     }
 
+    // Fake data
     return MockUserLoader.load();
   }
 }

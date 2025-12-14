@@ -15,8 +15,7 @@ class GamesRepositoryImpl implements GamesRepository {
   @override
   ResultFuture<List<BetGame>> fetchGames() async {
     try {
-      final raw = await dataSource.fetchGames();
-      final games = raw.map(BetGame.fromJson).toList();
+      final games = await dataSource.fetchGames();
       return Right(games);
     } on GamesDataSourceException catch (e) {
       return Left(GamesFailure.server(e.message));
